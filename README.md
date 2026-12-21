@@ -1,3 +1,13 @@
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=busecoban&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=busecoban&theme=transparent&hide_border=true)<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-night.svg">
+  <img src="./assets/banner-day.svg" width="100%" alt="Pixel art of a small captain and a cat sailing past white houses, a windmill and a castle">
+</picture>
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-night.svg">
+    <img src="./assets/stats-day.svg" width="636" alt="GitHub stats: contributions, streaks, commits, pull requests, issues and stars">
+  </picture>
+</p>
